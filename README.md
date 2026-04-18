@@ -54,9 +54,9 @@ business problems are addressed using predictive and descriptive modelling techn
 ## 🗂️ Project Structure
 london-fire-brigade-analysis/
 │
-├── LFB_Analysis.ipynb                    # Main analysis notebook (CRISP-DM)
-├── README.md                             # Project documentation
-├── Metadata.xlsx                         # Dataset column descriptions
+├── LFB_Analysis.ipynb # Main analysis notebook (CRISP-DM)
+├── README.md # Project documentation
+├── Metadata.xlsx # Dataset column descriptions
 │
 ├── fig01_incident_group_distribution.png
 ├── fig02_response_time_distribution.png
@@ -66,6 +66,7 @@ london-fire-brigade-analysis/
 ├── fig06_bp1_regression_evaluation.png
 ├── fig07_kmeans_optimal_k.png
 └── fig08_bp2_clustering.png
+
 
 > ⚠️ **Dataset not included** in this repository due to file size (66MB).  
 > Download directly from [data.london.gov.uk](https://data.london.gov.uk/dataset/london-fire-brigade-incident-records)  
