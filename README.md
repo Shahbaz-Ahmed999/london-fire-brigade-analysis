@@ -111,7 +111,7 @@ Evaluation              →  AUC, MAE, R², Silhouette across all models
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/london-fire-brigade-analysis.git
+git clone https://github.com/Shahbaz-Ahmed999/london-fire-brigade-analysis.git
 
 # 2. Install dependencies
 pip install pandas numpy matplotlib seaborn scikit-learn scipy openpyxl
