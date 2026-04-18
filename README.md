@@ -131,5 +131,5 @@ jupyter notebook LFB_Analysis.ipynb
 
 **Shahbaz Ahmed Khan**    
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](www.linkedin.com/in/shahbaz-ahmed-0s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/shahbaz-ahmed-0s)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/Shahbaz-Ahmed999)
