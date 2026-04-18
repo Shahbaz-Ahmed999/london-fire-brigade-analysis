@@ -129,8 +129,7 @@ jupyter notebook LFB_Analysis.ipynb
 
 ## 👤 Author
 
-**[Shahbaz Ahmed Khan]**  
-Data Science Portfolio Project  
+**Shahbaz Ahmed Khan**    
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](www.linkedin.com/in/shahbaz-ahmed-0s)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/Shahbaz-Ahmed999)
